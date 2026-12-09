@@ -1,138 +1,94 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:101D35,100:142B50&height=200&section=header&text=IHEB%20LASHEM&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER&descSize=18&descColor=8FB8FF&descAlignY=60" width="100%" />
+# IHEB LASHEM
+
+**FULL-STACK DEVELOPER**
+
+Designing, engineering, and building web applications.
 
 <br/>
 
-<a href="https://github.com/IhebLashemDev">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/iheb-lashem/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="mailto:iheblasshem@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+[GitHub](https://github.com/IhebLashemDev) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/iheb-lashem/) &nbsp; / &nbsp; [Email](mailto:iheblasshem@gmail.com)
 
-<br/><br/>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Building+modern+digital+experiences" />
+`REACT` &nbsp; `NEXT.JS` &nbsp; `NODE.JS` &nbsp; `POSTGRESQL`
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
+## 01 — PROFILE
 
-## ABOUT ME
+I'm a Full-Stack Developer focused on building complete web applications, combining thoughtful frontend experiences with structured backend systems.
 
-Full-Stack Developer passionate about building modern web applications and complete digital products.
+My work covers the entire development process: interface development, API design, authentication, database modeling, and real-time functionality.
 
-I work across frontend, backend, and database development, transforming ideas into functional and reliable applications.
+I believe good software is not just about making things work — it's about making them maintainable, intuitive, and reliable.
 
-- Modern frontend development
-- Backend architecture and REST APIs
-- Database design and integration
-- Real-time application features
-
-</td>
-<td width="40%" valign="top">
-
-## PROFILE
-
-**ROLE**
-
-Full-Stack Developer
-
-**LOCATION**
-
-Tunisia
-
-**SPECIALTY**
-
-Web Development
-
-**CORE STACK**
-
-React · Next.js · Node.js
-
-**FOCUS**
-
-Building digital products
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-## TECH STACK
-
-<sub>TOOLS AND TECHNOLOGIES</sub>
-
-<br/><br/>
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark"/>
-
-<br/><br/>
-
-**BACKEND**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,socketio&theme=dark"/>
-
-<br/><br/>
-
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark"/>
-
-<br/><br/>
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel&theme=dark"/>
-
-</div>
+| | |
+|:--|:--|
+| **Discipline** | Full-Stack Web Development |
+| **Frontend** | React, Next.js, TypeScript |
+| **Backend** | Node.js, Express.js |
+| **Data** | PostgreSQL, MongoDB, Redis |
+| **Location** | Tunisia |
 
 ---
 
+## 02 — ENGINEERING CAPABILITIES
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / FRONTEND
+### FRONTEND ENGINEERING
 
-Modern responsive interfaces using React, Next.js and Tailwind CSS.
+Building responsive and maintainable interfaces.
+
+- Component-based architecture
+- Responsive UI development
+- Modern application interfaces
+- State and data management
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / BACKEND
+### BACKEND ENGINEERING
 
-REST APIs, authentication, server-side logic and application architecture.
+Developing reliable application logic and services.
+
+- REST API development
+- Authentication and authorization
+- Server-side architecture
+- Real-time communication
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / DATABASES
+### DATABASE ENGINEERING
 
-Data modeling and management with PostgreSQL, MongoDB and Redis.
+Structuring and managing application data.
+
+- Relational database design
+- Data modeling
+- ORM integration
+- Query and data management
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / REAL-TIME
+### PRODUCT DEVELOPMENT
 
-Live communication, messaging and event-driven features with Socket.io.
+Turning concepts into functional applications.
+
+- Full-stack integration
+- Admin dashboards
+- Real-time features
+- Deployment and delivery
 
 </td>
 </tr>
@@ -140,17 +96,99 @@ Live communication, messaging and event-driven features with Socket.io.
 
 ---
 
+## 03 — TECHNOLOGY STACK
+
+**01. FRONTEND**
+
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
+
+**02. BACKEND**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,prisma)
+
+**03. DATABASES**
+
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis)
+
+**04. TOOLS & ENVIRONMENT**
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel)
+
+---
+
+## 04 — SELECTED ENGINEERING WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### LUXEVAULT
+
+**Full-Stack Application**
+
+An application featuring a dedicated administration dashboard and real-time customer communication.
+
+`Next.js` `PostgreSQL` `Prisma` `Socket.io`
+
+</td>
+<td width="50%" valign="top">
+
+### PULSECHAT
+
+**Real-Time Communication**
+
+A modern messaging application with authentication and a focused dark user interface.
+
+`Next.js` `Supabase`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ANBARA PARFUMS
+
+**E-Commerce Platform**
+
+A modern online perfume store with a refined shopping experience and cash-on-delivery workflow.
+
+`Next.js` `Tailwind CSS` `Redis`
+
+</td>
+<td width="50%" valign="top">
+
+### OTHER DEVELOPMENT
+
+**Continuous Engineering**
+
+Exploring backend architecture, API development, database systems, and modern application workflows.
+
+`Node.js` `Express` `TypeScript`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 05 — CURRENT DIRECTION
+
+- Building complete and maintainable web applications.
+- Improving backend architecture and database design.
+- Exploring scalable application development.
+- Refining frontend engineering and user experience.
+
+---
+
+## 06 — GITHUB
+
 <div align="center">
 
-## GITHUB ANALYTICS
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=IhebLashemDev&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&rank_icon=github"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=IhebLashemDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github"/>
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IhebLashemDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IhebLashemDev&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E"/>
 
 </div>
 
@@ -158,20 +196,18 @@ Live communication, messaging and event-driven features with Socket.io.
 
 <div align="center">
 
-## LET'S CONNECT
+### HAVE A PROJECT IN MIND?
 
-**Have an idea or an interesting opportunity?**
+I'm open to professional opportunities, freelance work, and meaningful collaborations.
 
-Let's build something meaningful.
+**Let's build something that matters.**
 
 <br/>
 
-<a href="mailto:iheblasshem@gmail.com">
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[CONTACT ME](mailto:iheblasshem@gmail.com) &nbsp; · &nbsp; [CONNECT ON LINKEDIN](https://www.linkedin.com/in/iheb-lashem/)
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:142B50,50:101D35,100:080D18&height=100&section=footer"/>
+<sub>ENGINEERED WITH PURPOSE · IHEB LASHEM</sub>
 
 </div>
