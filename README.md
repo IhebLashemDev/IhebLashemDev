@@ -1,213 +1,121 @@
-
 <div align="center">
 
-# IHEB LASHEM
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,14&height=180&section=header&text=Iheb%20Lashem&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer&descAlignY=55&descSize=18" />
 
-**FULL-STACK DEVELOPER**
+<br>
 
-Designing, engineering, and building web applications.
+### Building modern web applications with a focus on  
+**clean interfaces · practical solutions · reliable backend systems**
 
-<br/>
+<br>
 
-[GitHub](https://github.com/IhebLashemDev) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/iheb-lashem/) &nbsp; / &nbsp; [Email](mailto:iheblasshem@gmail.com)
+<a href="https://github.com/IhebLashemDev">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/iheb-lashem/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="mailto:iheblasshem@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<br/>
+<br><br>
 
-`REACT` &nbsp; `NEXT.JS` &nbsp; `NODE.JS` &nbsp; `POSTGRESQL`
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js;Turning+ideas+into+working+products" alt="Typing SVG" />
 
 </div>
 
----
-
-## 01 — PROFILE
-
-I'm a Full-Stack Developer focused on building complete web applications, combining thoughtful frontend experiences with structured backend systems.
-
-My work covers the entire development process: interface development, API design, authentication, database modeling, and real-time functionality.
-
-I believe good software is not just about making things work — it's about making them maintainable, intuitive, and reliable.
-
-| | |
-|:--|:--|
-| **Discipline** | Full-Stack Web Development |
-| **Frontend** | React, Next.js, TypeScript |
-| **Backend** | Node.js, Express.js |
-| **Data** | PostgreSQL, MongoDB, Redis |
-| **Location** | Tunisia |
+<br>
 
 ---
-
-## 02 — ENGINEERING CAPABILITIES
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-### FRONTEND ENGINEERING
+### ✦ About Me
 
-Building responsive and maintainable interfaces.
+I'm a **Full-Stack Developer** passionate about building complete digital products — from polished user interfaces to robust backend systems.
 
-- Component-based architecture
-- Responsive UI development
-- Modern application interfaces
-- State and data management
+I enjoy taking ideas from concept to production: designing responsive interfaces, building e-commerce platforms, crafting clean REST APIs, and working with modern databases.
 
-</td>
-<td width="50%" valign="top">
+My process is straightforward:
 
-### BACKEND ENGINEERING
+**Understand → Build → Improve**
 
-Developing reliable application logic and services.
-
-- REST API development
-- Authentication and authorization
-- Server-side architecture
-- Real-time communication
+I'm constantly growing through real-world projects, internships, and hands-on experimentation with the latest web technologies.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-### DATABASE ENGINEERING
+### ✦ Currently Working On
 
-Structuring and managing application data.
-
-- Relational database design
-- Data modeling
-- ORM integration
-- Query and data management
-
-</td>
-<td width="50%" valign="top">
-
-### PRODUCT DEVELOPMENT
-
-Turning concepts into functional applications.
-
-- Full-stack integration
-- Admin dashboards
-- Real-time features
-- Deployment and delivery
+- Building full-stack web applications
+- Deepening my expertise in **React** & **Next.js**
+- Developing scalable **Node.js** & **Express** APIs
+- Working with **PostgreSQL** & **MongoDB**
+- Actively seeking opportunities to grow as a developer
 
 </td>
 </tr>
 </table>
 
----
-
-## 03 — TECHNOLOGY STACK
-
-**01. FRONTEND**
-
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
-
-**02. BACKEND**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,prisma)
-
-**03. DATABASES**
-
-![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis)
-
-**04. TOOLS & ENVIRONMENT**
-
-![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel)
+<br>
 
 ---
-
-## 04 — SELECTED ENGINEERING WORK
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### LUXEVAULT
-
-**Full-Stack Application**
-
-An application featuring a dedicated administration dashboard and real-time customer communication.
-
-`Next.js` `PostgreSQL` `Prisma` `Socket.io`
-
-</td>
-<td width="50%" valign="top">
-
-### PULSECHAT
-
-**Real-Time Communication**
-
-A modern messaging application with authentication and a focused dark user interface.
-
-`Next.js` `Supabase`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ANBARA PARFUMS
-
-**E-Commerce Platform**
-
-A modern online perfume store with a refined shopping experience and cash-on-delivery workflow.
-
-`Next.js` `Tailwind CSS` `Redis`
-
-</td>
-<td width="50%" valign="top">
-
-### OTHER DEVELOPMENT
-
-**Continuous Engineering**
-
-Exploring backend architecture, API development, database systems, and modern application workflows.
-
-`Node.js` `Express` `TypeScript`
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 — CURRENT DIRECTION
-
-- Building complete and maintainable web applications.
-- Improving backend architecture and database design.
-- Exploring scalable application development.
-- Refining frontend engineering and user experience.
-
----
-
-## 06 — GITHUB
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=IhebLashemDev&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&rank_icon=github"/>
+## ✦ Technology Stack
 
-<br/>
+<br>
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IhebLashemDev&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8B949E"/>
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,framer" />
+
+<br><br>
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastify,prisma" />
+
+<br><br>
+
+**Database**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
+
+<br><br>
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel" />
 
 </div>
 
+<br>
+
 ---
 
 <div align="center">
 
-### HAVE A PROJECT IN MIND?
+## ✦ Let's Build Something Together
 
-I'm open to professional opportunities, freelance work, and meaningful collaborations.
+I'm open to **internships**, **junior developer roles**, **freelance projects**, and **collaborations**.
 
-**Let's build something that matters.**
+If you have an idea or opportunity you'd like to discuss, feel free to reach out.
 
-<br/>
+<br>
 
-[CONTACT ME](mailto:iheblasshem@gmail.com) &nbsp; · &nbsp; [CONNECT ON LINKEDIN](https://www.linkedin.com/in/iheb-lashem/)
+<a href="mailto:iheblasshem@gmail.com">
+  <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<br/>
+<br><br>
 
-<sub>ENGINEERED WITH PURPOSE · IHEB LASHEM</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,14&height=120&section=footer" />
 
 </div>
