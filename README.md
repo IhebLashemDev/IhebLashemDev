@@ -1,117 +1,180 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# IHEB LASHEM
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080D18,50:101D35,100:142B50&height=230&section=header&text=IHEB%20LASHEM&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%20%7C%20%20BUILDING%20DIGITAL%20EXPERIENCES&descSize=12&descColor=8FB8FF&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:080D18,50:101D35,100:142B50\&height=230\&section=header\&text=IHEB%20LASHEM\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=FULL-STACK%20DEVELOPER%20%20%7C%20%20BUILDING%20DIGITAL%20EXPERIENCES\&descSize=12\&descColor=8FB8FF\&descAlignY=65)" width="100%"/>
 
-### FULL-STACK DEVELOPER
+\<br/>
 
-Building digital products with modern technologies.
+\<a href="[https://github.com/IhebLashemDev](https://github.com/IhebLashemDev)">\<img src="[https://img.shields.io/badge/GITHUB-0D1117?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0D1117?style=flat-square\&logo=github\&logoColor=white)"/>\</a>
+\<a href="[https://www.linkedin.com/in/iheb-lashem/](https://www.linkedin.com/in/iheb-lashem/)">\<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square\&logo=linkedin\&logoColor=0A66C2)"/>\</a>
+\<a href="mailto\:iheblasshem\@gmail.com">\<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=flat-square&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/EMAIL-0D1117?style=flat-square\&logo=gmail\&logoColor=EA4335)"/>\</a>
 
-[GitHub](https://github.com/IhebLashemDev) · [LinkedIn](https://www.linkedin.com/in/iheb-lashem/) · [Email](mailto:iheblasshem@gmail.com)
+\<br/>\<br/>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+modern+web+applications.;Engineering+the+frontend+and+backend.;Turning+ideas+into+digital+products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Building+modern+web+applications.;Engineering+the+frontend+and+backend.;Turning+ideas+into+digital+products)." />
 
-![Profile Views](https://komarev.com/ghpvc/?username=IhebLashemDev&style=flat&color=2563eb&label=PROFILE+VIEWS)
+\<br/>
 
-</div>
+\</div>
+
+\<table>
+\<tr>
+\<td width="58%" valign="top">
+
+###   ABOUT ME
+
+I'm a **Full-Stack Developer** passionate about engineering modern web applications and building complete digital experiences.
+
+I enjoy working across the entire development process — from intuitive interfaces to backend architecture and database design.
+
+- Building scalable web applications
+- Designing clean and responsive interfaces
+- Developing robust backend systems
+- Exploring modern technologies and architectures
+
+\</td>
+\<td width="42%" valign="top">
+
+###   QUICK INFO
+
+**ROLE**
+
+Full-Stack Developer
+
+**SPECIALIZATION**
+
+Web Development
+
+**CORE STACK**
+
+React · Next.js · Node.js
+
+**LOCATION**
+
+Tunisia 🇹🇳
+
+**STATUS**
+
+Open to opportunities
+
+\</td>
+\</tr>
+\</table>
+
+\<br/>
+
+\<div align="center">
+
+###   TECHNICAL ARSENAL
+
+\<sub>TECHNOLOGIES I USE TO BUILD DIGITAL PRODUCTS\</sub>
+
+\<br/>\<br/>
+
+**01 — FRONTEND**
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind\&theme=dark)" />
+
+\<br/>\<br/>
+
+**02 — BACKEND**
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,prisma,socketio&theme=dark](https://skillicons.dev/icons?i=nodejs,express,prisma,socketio\&theme=dark)" />
+
+\<br/>\<br/>
+
+**03 — DATABASES**
+
+\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis\&theme=dark)" />
+
+\<br/>\<br/>
+
+**04 — TOOLS & PLATFORMS**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,docker,postman,figma,vscode,vercel\&theme=dark)" />
+
+\</div>
+
+\<br/>
 
 ---
 
-## ABOUT
+\<div align="center">
 
-I'm a Full-Stack Developer focused on building modern, scalable, and user-oriented web applications.
+###   WHAT I DO
 
-I work across the entire development lifecycle — from crafting responsive interfaces to designing backend architectures, developing REST APIs, and managing databases.
+\</div>
 
-I value clean code, thoughtful architecture, performance, and solutions that solve real problems.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**My approach:** Understand the problem. Design the solution. Build it right.
+**01 / FRONTEND ENGINEERING**
 
----
+Crafting modern interfaces with React and Next.js, focusing on usability, responsive layouts and performance.
 
-## TECHNICAL EXPERTISE
+\</td> \<td width="50%" valign="top">
 
-**Frontend Development**
+**02 / BACKEND ENGINEERING**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+Building REST APIs, authentication systems, business logic and reliable server-side applications.
 
-**Backend Development**
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+**03 / DATABASE DESIGN**
 
-**Databases & Infrastructure**
+Working with PostgreSQL, MongoDB and Redis to structure and manage application data.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+\</td>
+\<td width="50%" valign="top">
 
-**Development Tools**
+**04 / FULL-STACK SOLUTIONS**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+Connecting frontend, backend and databases into complete, functional digital products.
 
----
+\</td> \</tr> \</table>
 
-## WHAT I BUILD
+\<br/>
 
-| Area | Focus |
-|---|---|
-| Frontend | Responsive interfaces, modern UI/UX, component-based architecture |
-| Backend | REST APIs, authentication, business logic, server-side development |
-| Database | Data modeling, relational and NoSQL databases |
-| Real-time | Live communication, messaging, event-driven features |
-| Full-Stack | Complete applications, admin dashboards, integrated systems |
+\<div align="center">
 
----
+###   GITHUB ANALYTICS
 
-## CURRENT FOCUS
+\<sub>A SNAPSHOT OF MY DEVELOPMENT ACTIVITY\</sub>
 
-- Building production-oriented full-stack applications.
-- Improving backend architecture and database design.
-- Exploring scalable application development.
-- Developing better user experiences through modern frontend technologies.
+\<br/>\<br/>
+
+\<img width="96%" src="[https://github-readme-stats.vercel.app/api?username=IhebLashemDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=IhebLashemDev\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9\&rank_icon=github)"/>
+
+\<br/>\<br/>
+
+\<img width="70%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=IhebLashemDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=IhebLashemDev\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&text_color=C9D1D9)"/>
+
+\<br/>\<br/>
+
+\<img width="96%" src="[https://github-readme-streak-stats.herokuapp.com/?user=IhebLashemDev&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=IhebLashemDev\&hide_border=true\&background=0D1117\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF\&sideLabels=C9D1D9\&dates=8B949E)"/>
+
+\</div>
+
+\<br/>
 
 ---
 
-## GITHUB ACTIVITY
+\<div align="center">
 
-<div align="center">
+###   LET'S CONNECT
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IhebLashemDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github)
+**Have an idea? Let's turn it into something real.**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IhebLashemDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
+\<br/>
 
-</div>
+\<a href="mailto\:iheblasshem\@gmail.com">\<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_TALK-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white"/>\</a>
+\<a href="[https://www.linkedin.com/in/iheb-lashem/](https://www.linkedin.com/in/iheb-lashem/)">\<img src="[https://img.shields.io/badge/CONNECT_ON_LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-161B22?style=for-the-badge\&logo=linkedin\&logoColor=58A6FF)"/>\</a>
 
----
+\<br/>\<br/>
 
-## LET'S CONNECT
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:142B50,50:101D35,100:080D18&height=75&section=footer&text=BUILD%20%20%E2%80%A2%20%20CREATE%20%20%E2%80%A2%20%20INNOVATE&fontSize=13&fontColor=8FB8FF](https://capsule-render.vercel.app/api?type=rect\&color=0:142B50,50:101D35,100:080D18\&height=75\&section=footer\&text=BUILD%20%20%E2%80%A2%20%20CREATE%20%20%E2%80%A2%20%20INNOVATE\&fontSize=13\&fontColor=8FB8FF)"/>
 
-I'm open to professional opportunities, freelance projects, and collaborations.
-
-Have an interesting idea or a project in mind?
-
-**Let's build something meaningful.**
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/iheb-lashem/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iheblasshem@gmail.com)
-
-<br/>
-
-<sub>Designed & built with purpose by Iheb Lashem.</sub>
-
-</div>
+\</div>
